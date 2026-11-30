@@ -1,4 +1,4 @@
-![totoro](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdPTr4DXKd3r0ExRGUDmYt5bjBJyaY5ii7XFh8kFu3uA&s=10)
+![totoro](https://i.pinimg.com/originals/ac/a6/5c/aca65c539244e788b2c8e54a464d5cf3.gif)
 
 <!--
 ## Hi there 👋
